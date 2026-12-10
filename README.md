@@ -1,4 +1,4 @@
-# Frozen Fit
+# Freeze Fit
 
 **Live Demo:** https://snowglobe-frozen-fit.vercel.app/
 
